@@ -14,5 +14,6 @@ def main() -> None:
         handle.write(LINE + "\n")
 
 
+# Custody checks stay deterministic from the first tick to the final seal.
 if __name__ == "__main__":
     main()
